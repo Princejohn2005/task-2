@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body>
+        <main class="card" role="main">
+          <h1>Progress Bar on Typing</h1>
+          <p class="lead">Type into the box — the progress bar below fills in real time based on a maximum character length. The bar changes color as you near the limit.</p>
+      
+          <div>
+            <label for="inputText">Your text</label>
+            <textarea id="inputText" placeholder="Start typing..." aria-describedby="helpText" data-maxlength="200" maxlength="1000"></textarea>
+            <div id="helpText" class="meta">Tip: the demo uses a configurable <code>data-maxlength</code>. You can change it to whatever you need.</div>
+      
+            <div class="progress-wrap" aria-hidden="false">
+              <!-- progress element with accessible attributes -->
+              <div id="progressBar" class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-live="polite">
+                <div id="progressFill" class="progress-fill" style="width:0%">
+                  <div id="progressPercent" class="progress-percent">0%</div>
+                </div>
+              </div>
+      
+              <div class="meta" style="margin-top:8px">
+                <div id="charCount">0 / <span id="maxCount">200</span> chars</div>
+                <div id="leftCount" aria-hidden="true">200 left</div>
+              </div>
+            </div>
+          </div>
+        </main>
+      
+</body>
+<script src="script.js"></script>
+</html>
